@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall — Duel of Four Sigils</title>
+<meta name="description" content="Emberfall: an original offline card duel. Spend Ember, summon sigil-beasts, chain a Resonance, and burn Kael the Ashen's 30 Life to ash.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%96%B2%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage" aria-label="Emberfall card game">
+  <div id="backdrop" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <section id="screen-title" class="screen">
+    <div class="title-sigil" aria-hidden="true">
+      <span class="sig flame">▲</span><span class="sig tide">●</span><span class="sig stone">◆</span><span class="sig gale">✦</span>
+    </div>
+    <p class="eyebrow">AN ORIGINAL CARD DUEL · YOU vs KAEL THE ASHEN</p>
+    <h1>EMBER<span>FALL</span></h1>
+    <p class="tagline">Duel of Four Sigils — spend Ember, summon sigil-beasts,<br>
+      chain a Resonance, and burn your rival's 30 Life to ash.</p>
+    <div id="title-fan" aria-hidden="true"></div>
+    <div class="title-actions">
+      <button id="btn-play" class="btn primary">▶&nbsp; Start Duel</button>
+      <button id="btn-how" class="btn">How to Play</button>
+      <button id="btn-diff" class="btn">Rival: Cunning</button>
+    </div>
+    <p class="keys">Mouse: click a card, then a target &nbsp;·&nbsp; Keys: 1–7 play card · Enter end turn · H help · M mute</p>
+  </section>
+
+  <section id="screen-game" class="screen hidden">
+    <header id="rival-bar" class="hero-bar"></header>
+    <div id="rival-board" class="board-row" aria-label="Rival creatures"></div>
+    <div id="midline">
+      <div id="turn-banner">YOUR TURN</div>
+      <p id="message" role="status"></p>
+      <div id="ember-box" aria-label="Ember"></div>
+      <button id="btn-end" class="btn primary small">End Turn ⏎</button>
+      <button id="btn-help2" class="btn small">? Help</button>
+    </div>
+    <div id="player-board" class="board-row" aria-label="Your creatures"></div>
+    <footer id="player-zone">
+      <div id="player-bar" class="hero-bar"></div>
+      <div id="hand" aria-label="Your hand"></div>
+      <div id="deck-box"></div>
+    </footer>
+  </section>
+
+  <section id="overlay" class="hidden" role="dialog" aria-modal="true"></section>
+  <div id="floaters" aria-hidden="true"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
